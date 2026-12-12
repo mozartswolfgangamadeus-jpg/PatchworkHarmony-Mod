@@ -1,0 +1,180 @@
+[2026-12-12T07:42:06.912Z] {"type":"DEBUG_STARTED","time":"2026-12-12T07:42:06.896Z"}
+[2026-12-12T07:42:07.375Z] {"type":"PHASER_KEYBOARD_HOOKED","time":"2026-12-12T07:42:07.371Z"}
+[2026-12-12T07:42:07.435Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:07.426Z","state":"Boot","boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:07.668Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:07.655Z","state":"Load","boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:09.706Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:09.685Z","state":"MainMenu","boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:11.262Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:11.257Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:11.323Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:11.320Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:15.416Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:15.405Z","state":"Intro","timer":6,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:16.505Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:16.500Z","state":"Intro","timer":63,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:17.093Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:17.090Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:17.168Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:17.154Z","state":"Intro","timer":2,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:17.182Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:17.160Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:17.408Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:17.404Z","state":"Intro","timer":18,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:18.163Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:18.154Z","state":"Intro","timer":63,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:18.524Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:18.519Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:18.609Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:18.607Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:18.657Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:18.654Z","state":"Intro","timer":7,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:19.663Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:19.655Z","state":"Intro","timer":68,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:19.920Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:19.913Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:20.013Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:20.010Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:24.260Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:24.249Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:26.907Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:26.904Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":61,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:28.224Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:28.212Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:42:28.328Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:28.323Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:42:29.349Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:29.346Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:29.429Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:29.426Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":3,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:29.448Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:29.435Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:29.659Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:29.655Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":18,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:29.729Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:29.726Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:29.824Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:29.822Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:30.407Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:30.404Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":61,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:30.700Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:30.696Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:30.804Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:30.802Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:30.910Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:30.905Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":0,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:31.105Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:31.101Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:42:31.202Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:31.197Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:42:34.706Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:34.699Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:34.803Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:34.800Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:35.758Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:35.748Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:35.855Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:35.851Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:36.766Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:36.762Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:42:36.842Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:36.838Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:42:37.485Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:37.477Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:37.573Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:37.570Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:38.831Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:38.826Z","button":"NHẢY"}
+[2026-12-12T07:42:38.902Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:38.897Z","button":"NHẢY"}
+[2026-12-12T07:42:41.158Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:41.154Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:41.526Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:41.521Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:41.628Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:41.624Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:41.895Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:41.891Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:42.005Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:42.000Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:42.021Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:42.018Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:42.158Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:42.154Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:42.186Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:42.178Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:42.298Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:42.295Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:42.398Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:42.394Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:42.489Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:42.485Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:42.510Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:42.496Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:42.591Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:42.587Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:42.678Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:42.674Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:42.794Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:42.788Z","button":"NHẢY"}
+[2026-12-12T07:42:42.897Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:42.892Z","button":"NHẢY"}
+[2026-12-12T07:42:42.919Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:42.915Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:43.160Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:43.157Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:42:43.276Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:43.273Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:42:43.439Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:43.435Z","button":"THAO TÁC Q"}
+[2026-12-12T07:42:43.541Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:43.538Z","button":"THAO TÁC Q"}
+[2026-12-12T07:42:43.738Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:43.733Z","button":"THAO TÁC W"}
+[2026-12-12T07:42:43.837Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:43.834Z","button":"THAO TÁC W"}
+[2026-12-12T07:42:44.032Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:42:44.028Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:44.158Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:44.154Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:42:45.302Z] {"type":"TOUCH_UP","time":"2026-12-12T07:42:45.294Z","button":"SPACE / SKIP"}
+[2026-12-12T07:42:45.420Z] {"type":"GAME_STATE","time":"2026-12-12T07:42:45.405Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:30.301Z] {"type":"DEBUG_STARTED","time":"2026-12-12T07:44:30.272Z"}
+[2026-12-12T07:44:30.546Z] {"type":"PHASER_KEYBOARD_HOOKED","time":"2026-12-12T07:44:30.542Z"}
+[2026-12-12T07:44:30.792Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:30.782Z","state":"Load","boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:32.879Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:32.868Z","state":"MainMenu","boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:33.828Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:33.824Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:33.880Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:33.875Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:38.046Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:38.031Z","state":"Intro","timer":11,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:39.039Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:39.031Z","state":"Intro","timer":67,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:39.829Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:39.822Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:39.922Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:39.917Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:40.034Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:40.031Z","state":"Intro","timer":10,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:41.037Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:41.031Z","state":"Intro","timer":72,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:41.205Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:41.199Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:41.284Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:41.281Z","state":"Intro","timer":2,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:41.308Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:41.304Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:41.534Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:41.531Z","state":"Intro","timer":19,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:42.288Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:42.281Z","state":"Intro","timer":64,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:42.725Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:42.719Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:42.788Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:42.781Z","state":"Intro","timer":93,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:42.816Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:42.807Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:43.035Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:43.031Z","state":"Intro","timer":109,"timerRequired":60,"boxExists":false,"spacebarExists":false,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:46.969Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:46.961Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:49.784Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:49.781Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":70,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:50.141Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:50.138Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:50.245Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:50.238Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:50.285Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:50.281Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":4,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:51.287Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:51.281Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":61,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:51.621Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:51.615Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:51.688Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:51.682Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:51.791Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:51.782Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":0,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:52.266Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:52.256Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:44:52.356Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:52.348Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:44:52.960Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:52.957Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:44:53.063Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:53.058Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:44:54.027Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:54.023Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:44:54.130Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:54.127Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:44:55.567Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:55.563Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:44:55.651Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:55.645Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:44:59.271Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:44:59.268Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:59.285Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:59.281Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":0,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:44:59.346Z] {"type":"TOUCH_UP","time":"2026-12-12T07:44:59.342Z","button":"SPACE / SKIP"}
+[2026-12-12T07:44:59.535Z] {"type":"GAME_STATE","time":"2026-12-12T07:44:59.531Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":12,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:00.534Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:00.531Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":73,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:00.866Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:00.864Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:00.949Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:00.947Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:01.039Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:01.032Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":0,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:01.976Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:01.973Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:45:02.072Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:02.069Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:45:02.850Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:02.845Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:02.962Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:02.958Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:03.745Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:03.739Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:03.783Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:03.781Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":0,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:03.858Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:03.851Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:04.038Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:04.031Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":0,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:05.630Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:05.627Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:05.734Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:05.729Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:06.237Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:06.232Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:06.330Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:06.327Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":0,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:06.341Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:06.338Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:06.537Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:06.531Z","state":"Play","cutscenePlaying":false,"hasFirstGear":false,"playedBoxScene":false,"timer":0,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:06.549Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.546Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.558Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.547Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.584Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.579Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.586Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.580Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.608Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.602Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.615Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.603Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.627Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.622Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.635Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.625Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.652Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.646Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.655Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.647Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.671Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.668Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.675Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.669Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.697Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.691Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.702Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.692Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.715Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.712Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.725Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.714Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.739Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.734Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.745Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.735Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.753Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.748Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.756Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.749Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.784Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:06.779Z","method":"collectFirstGear","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:06.790Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:06.781Z","method":"collectFirstGear","cutscenePlaying":true,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:07.759Z] {"type":"METHOD_ENTER","time":"2026-12-12T07:45:07.756Z","method":"inBox","cutscenePlaying":false,"hasFirstGear":false,"boxVisible":false}
+[2026-12-12T07:45:07.765Z] {"type":"METHOD_EXIT","time":"2026-12-12T07:45:07.758Z","method":"inBox","cutscenePlaying":true,"hasFirstGear":true,"boxVisible":true}
+[2026-12-12T07:45:07.804Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:07.799Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:08.893Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:08.887Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:09.036Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:09.031Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:09.045Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:09.040Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:09.286Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:09.281Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:09.394Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:09.391Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:09.534Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:09.531Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:10.906Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:10.897Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:10.990Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:10.984Z","button":"NHẢY"}
+[2026-12-12T07:45:11.033Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:11.031Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:11.103Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:11.095Z","button":"NHẢY"}
+[2026-12-12T07:45:11.189Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:11.185Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:45:11.282Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:11.276Z","button":"TƯƠNG TÁC"}
+[2026-12-12T07:45:11.438Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:11.435Z","button":"THAO TÁC Q"}
+[2026-12-12T07:45:11.538Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:11.534Z","button":"THAO TÁC Q"}
+[2026-12-12T07:45:11.641Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:11.632Z","button":"THAO TÁC W"}
+[2026-12-12T07:45:11.723Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:11.716Z","button":"THAO TÁC W"}
+[2026-12-12T07:45:11.854Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:11.850Z","button":"ĐI XUỐNG"}
+[2026-12-12T07:45:11.947Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:11.943Z","button":"ĐI XUỐNG"}
+[2026-12-12T07:45:12.151Z] {"type":"TOUCH_DOWN","time":"2026-12-12T07:45:12.146Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:12.347Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:12.344Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":true,"managerIsDown":true,"mobileSpace":false,"spacePresses":0}
+[2026-12-12T07:45:12.787Z] {"type":"TOUCH_UP","time":"2026-12-12T07:45:12.783Z","button":"SPACE / SKIP"}
+[2026-12-12T07:45:13.034Z] {"type":"GAME_STATE","time":"2026-12-12T07:45:13.031Z","state":"Play","cutscenePlaying":false,"hasFirstGear":true,"playedBoxScene":false,"timer":1,"timerRequired":60,"boxExists":true,"spacebarExists":true,"keyIsDown":false,"managerIsDown":false,"mobileSpace":false,"spacePresses":0}

@@ -304,7 +304,7 @@ Play.prototype = {
 			this.wall.body.checkCollision.left = true;
 
 		// Code for exiting away from the boxscene
-		if(this.cutscenePlaying && this.hasFirstGear){
+		if(this.hasFirstGear && !this.playedBoxScene){
 			this.timer++;
 			
 			// If this.timer passed the spacebar delay, show the spacebar
@@ -312,9 +312,7 @@ Play.prototype = {
 				this.spacebar4.alpha = 1;
 
 			// If spacebar showing and you press space, player can now move, cutscene killed, spacebar killed
-			if((game.input.keyboard.isDown(Phaser.Keyboard.SPACEBAR) ||
-                            (game.input.keyboard.addKey(Phaser.Keyboard.SPACEBAR).isDown)) &&
-                            this.timer >= this.TIMER_VALUE) {
+			if(game.input.keyboard.isDown(Phaser.Keyboard.SPACEBAR) && this.timer >= this.TIMER_VALUE) {
 				this.boxScene.destroy();
 				this.spacebar4.destroy();
 				this.playedBoxScene = true;
@@ -622,6 +620,7 @@ Play.prototype = {
 		this.gear.destroy();
 		this.hasFirstGear = true;
 		this.boxScene.visible = true;
+                this._boxSpacePressSeen = window.__phSpacePresses || 0;
 		this.cutscenePlaying = true;
 	},
 

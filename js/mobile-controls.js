@@ -18,31 +18,48 @@
         87: ["w", "KeyW"]
     };
 
-
     const held = new Set();
 
     function key(code, down) {
-        if (typeof game === "undefined" || !game.input || !game.input.keyboard) return;
+        const currentGame = window.game;
+        if (!currentGame || !currentGame.input || !currentGame.input.keyboard) return;
 
-        const keyboard = game.input.keyboard;
+        const keyboard = currentGame.input.keyboard;
         const k = keyboard.addKey(code);
 
         if (down) {
             if (held.has(code)) return;
             held.add(code);
 
-            k.isDown = true;
-            k.timeDown = game.time.time;
-            k._justPressed = true;
-            k._justReleased = false;
+            if (typeof keyboard.onKeyDown === "function") {
+                keyboard.onKeyDown({
+                    keyCode: code,
+                    which: code,
+                    preventDefault: function(){},
+                    stopPropagation: function(){}
+                });
+            } else {
+                k.isDown = true;
+                k.timeDown = currentGame.time.time;
+                k._justPressed = true;
+                k.duration = 0;
+            }
         } else {
             if (!held.has(code)) return;
             held.delete(code);
 
-            k.isDown = false;
-            k.timeUp = game.time.time;
-            k._justPressed = false;
-            k._justReleased = true;
+            if (typeof keyboard.onKeyUp === "function") {
+                keyboard.onKeyUp({
+                    keyCode: code,
+                    which: code,
+                    preventDefault: function(){},
+                    stopPropagation: function(){}
+                });
+            } else {
+                k.isDown = false;
+                k.timeUp = currentGame.time.time;
+                k._justReleased = true;
+            }
         }
     }
 

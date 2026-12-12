@@ -1,0 +1,39 @@
+<!--LINK to our github repository: https://github.com/axu11/PatchworkHarmony
+    PATCHWORK HARMONY
+    Grapple Studio: Anfernee Lai, Andrew Xu, Michael Sim, Veenna San Felipe-->
+
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8" />
+    <title>Patchwork Harmony</title>
+    <script type="text/javascript" src="framework/phaser.min.js"></script>
+    <script type="text/javascript" src="js/main.js"></script>
+    <script type="text/javascript" src="js/states/Boot.js"></script>
+    <script type="text/javascript" src="js/states/Load.js"></script>
+    <script type="text/javascript" src="js/states/MainMenu.js"></script>
+    <script type="text/javascript" src="js/states/Intro.js"></script>
+    <script type="text/javascript" src="js/states/Play.js"></script>
+    <script type="text/javascript" src="js/states/Level2.js"></script>
+    <script type="text/javascript" src="js/states/Level3.js"></script>
+    <script type="text/javascript" src="js/states/Level4.js"></script>
+    <script type="text/javascript" src="js/states/Level5.js"></script>
+    <script type="text/javascript" src="js/states/Level7.js"></script>
+    <script type="text/javascript" src="js/states/Credits.js"></script>    
+    <script type="text/javascript" src="js/states/TestingRealm.js"></script>    
+    <script type="text/javascript" src="js/states/GameOver.js"></script>
+    <script type="text/javascript" src="js/prefabs/Platform.js"></script>
+    <script type="text/javascript" src="js/prefabs/Patches.js"></script>
+    <script type="text/javascript" src="js/prefabs/Switch.js"></script>
+    <script type="text/javascript" src="js/prefabs/PauseMenu.js"></script>
+    <script>function handleMouseDown(event) {window.focus();}
+                    window.onclick = function () { window.focus(); }</script>
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+</head>
+<body>
+    <img src="assets/img/PH-logo.png" alt="Game Logo" width="348" height="203.5" class = "center">
+    <div id="myGame"></div>
+    <h1  id="devTitle">Developed by Grapple Studio</h1>
+    <h2  id="devDescription">Anfernee Lai, Veenna San Felipe, Michael Sim, Andrew Xu</h2>
+</body>
+</html>

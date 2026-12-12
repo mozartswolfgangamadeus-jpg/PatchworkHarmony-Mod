@@ -23,7 +23,7 @@ MainMenu.prototype = {
 		// this.description.anchor.set(0.5);
 		
 		// Add developer title
-		this.devTitle = game.add.text(game.world.width - 10, game.world.height, 'Developed by Grapple Studio');
+		this.devTitle = game.add.text(game.world.width - 10, game.world.height, 'Developer by Hoàng Đăng');
 		this.devTitle.anchor.set(1);
 		this.devTitle.font = 'Gaegu';
 		this.devTitle.fontSize = 20;

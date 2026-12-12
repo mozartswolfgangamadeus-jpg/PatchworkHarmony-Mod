@@ -1,0 +1,101 @@
+<!--LINK to our github repository: https://github.com/axu11/PatchworkHarmony
+    PATCHWORK HARMONY
+    Grapple Studio: Anfernee Lai, Andrew Xu, Michael Sim, Veenna San Felipe-->
+
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+    <meta charset="UTF-8" />
+    <title>Patchwork Harmony</title>
+    <script type="text/javascript" src="framework/phaser.min.js"></script>
+    <script type="text/javascript" src="js/main.js"></script>
+    <script type="text/javascript" src="js/states/Boot.js"></script>
+    <script type="text/javascript" src="js/states/Load.js"></script>
+    <script type="text/javascript" src="js/states/MainMenu.js"></script>
+    <script type="text/javascript" src="js/states/Intro.js"></script>
+    <script type="text/javascript" src="js/states/Play.js"></script>
+    <script type="text/javascript" src="js/states/Level2.js"></script>
+    <script type="text/javascript" src="js/states/Level3.js"></script>
+    <script type="text/javascript" src="js/states/Level4.js"></script>
+    <script type="text/javascript" src="js/states/Level5.js"></script>
+    <script type="text/javascript" src="js/states/Level7.js"></script>
+    <script type="text/javascript" src="js/states/Credits.js"></script>    
+    <script type="text/javascript" src="js/states/TestingRealm.js"></script>    
+    <script type="text/javascript" src="js/states/GameOver.js"></script>
+    <script type="text/javascript" src="js/prefabs/Platform.js"></script>
+    <script type="text/javascript" src="js/prefabs/Patches.js"></script>
+    <script type="text/javascript" src="js/prefabs/Switch.js"></script>
+    <script type="text/javascript" src="js/prefabs/PauseMenu.js"></script>
+    <script>function handleMouseDown(event) {window.focus();}
+                    window.onclick = function () { window.focus(); }</script>
+    <link rel="stylesheet" type="text/css" href="css/styles.css">
+
+<!-- PATCHWORK_MOBILE_MOD -->
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<style>
+html, body {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100%;
+    min-height: 100%;
+    background: #000;
+    overflow-x: hidden;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+img[src*="PH-logo"] {
+    display: none !important;
+}
+#devDescription {
+    display: none !important;
+}
+#myGame {
+    width: 100vw !important;
+    max-width: 100vw !important;
+    margin: 0 auto !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#myGame canvas {
+    display: block;
+    max-width: 100vw !important;
+    max-height: 100dvh !important;
+    object-fit: contain;
+    touch-action: none;
+}
+@media (max-width: 768px) {
+    html, body {
+        height: 100%;
+        min-height: 100dvh;
+    }
+    body {
+        justify-content: center;
+    }
+    #myGame {
+        height: 100dvh;
+    }
+}
+</style>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    const logo = document.querySelector('img[src*="PH-logo"]');
+    if (logo) logo.style.display = "none";
+
+    const description = document.querySelector("#devDescription");
+    if (description) description.style.display = "none";
+});
+</script>
+<!-- END PATCHWORK_MOBILE_MOD -->
+
+</head>
+<body>
+    <img src="assets/img/PH-logo.png" alt="Game Logo" width="348" height="203.5" class = "center">
+    <div id="myGame"></div>
+    <h1  id="devTitle">Developer by Hoàng Đăng</h1>
+    <h2  id="devDescription">Anfernee Lai, Veenna San Felipe, Michael Sim, Andrew Xu</h2>
+</body>
+</html>

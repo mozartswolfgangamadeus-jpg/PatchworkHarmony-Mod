@@ -312,7 +312,9 @@ Play.prototype = {
 				this.spacebar4.alpha = 1;
 
 			// If spacebar showing and you press space, player can now move, cutscene killed, spacebar killed
-			if(game.input.keyboard.isDown(Phaser.Keyboard.SPACEBAR) && this.timer >= this.TIMER_VALUE) {
+			if((game.input.keyboard.isDown(Phaser.Keyboard.SPACEBAR) ||
+                            (game.input.keyboard.addKey(Phaser.Keyboard.SPACEBAR).isDown)) &&
+                            this.timer >= this.TIMER_VALUE) {
 				this.boxScene.destroy();
 				this.spacebar4.destroy();
 				this.playedBoxScene = true;
@@ -527,11 +529,11 @@ Play.prototype = {
 			this.box.body.gravity.y = 300;	// Box has gravity, will fall
 
 			// When picked up from left of box...
-			if(game.input.keyboard.addKey(this.player.facing == 'RIGHT' && Phaser.KeyCode.SHIFT).justPressed() && !this.cutscenePlaying && this.hitPlatform && Math.abs((this.player.x + this.player.width/2) - (this.box.x - this.box.width/2)) <= 5) {
+			if(game.input.keyboard.addKey(Phaser.KeyCode.SHIFT).justPressed() && !this.cutscenePlaying && this.hitPlatform && Math.abs((this.player.x + this.player.width/2) - (this.box.x - this.box.width/2)) <= 5) {
 				this.attached = true;
 			}
 			// When picked up from right of box... 
-			if(game.input.keyboard.addKey(this.player.facing == 'LEFT' && Phaser.KeyCode.SHIFT).justPressed() && !this.cutscenePlaying && this.hitPlatform && Math.abs((this.player.x - this.player.width/2) - (this.box.x + this.box.width/2)) <= 5) {
+			if(game.input.keyboard.addKey(Phaser.KeyCode.SHIFT).justPressed() && !this.cutscenePlaying && this.hitPlatform && Math.abs((this.player.x - this.player.width/2) - (this.box.x + this.box.width/2)) <= 5) {
 				this.attached = true;
 			}
 		}
